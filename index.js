@@ -12,5 +12,5 @@ function subtract(a, b) {
 
 function divide(a, b) {
     return a / b;
-    console.log("This is a test okay");
+    console.log("This is a test okay now");
 }

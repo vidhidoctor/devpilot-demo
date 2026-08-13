@@ -13,5 +13,5 @@ function subtract(a, b) {
 function divide(a, b) {
     return a / b;
 
-    console.log("This will i am not okay.....................");
+    console.log("This will I am not okay.....................");
 }
